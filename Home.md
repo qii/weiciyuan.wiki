@@ -1,1 +1,1 @@
-Welcome to the weiciyuan wiki!
+# [[新浪微博授权]]
