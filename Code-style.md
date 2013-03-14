@@ -1,0 +1,57 @@
+##id 资源
+
+2个词之间以_分割
+
+###控件的id
+
+因为Android这里是强转的，编译器无法发现类型错误，所以用类似匈牙利系统命名法
+
+TextView -> R.id.tv_xxx
+
+Button -> R.id.btn_xxx
+
+###菜单的id
+
+全部以menu_开头，比如
+
+R.id.menu_save
+
+R.id.menu_close
+
+#布局
+
+#菜单
+
+/res/menu 文件夹下面，分别是这样：
+
+R.menu.actionbar_menu_xxx
+
+R.menu.contextual_menu_xxx
+
+R.menu.popup_menu_xxx
+
+floating menu全部会以 DialogFragment 的形式实现，所以不需要
+
+
+#字符串
+
+string 资源，2个词之间以_分割
+
+#样式
+
+style 资源，首字母小写，后面词首字母大写
+
+##Preference 设置的资源
+
+string，title 是 pref_xxx_title 这样的形式，summary 是 pref_xxx_summary 
+
+##Activity和Fragment的命名，如果是 Dialog，可以省略 Fragment 或者 Activity
+
+动词+名词+Activity或者Fragment，比如 UpdateRemarkDialog
+
+名词+Activity
+
+##class View 变量
+Activity或者Fragment需要牵扯到的控件变量超过5个时候，建个Layout的private
+class，在里面设置好需要的变量，然后链接上去，以后从 layout.xxx 来获得
+控件
