@@ -66,7 +66,11 @@ R.menu.popup_menu_xxx
 
 ##图片资源
 /res/drawable 里面存放 xml 格式的图片
- 
+
+亮色系图片 R.drawable.xxx_light
+暗色系图片 R.drawable.xxx_dark
+
+
 ##字符串
 
 string 资源，2个词之间以_分割
