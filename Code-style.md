@@ -8,13 +8,14 @@
 
 ## 目录表
 
-* [id 资源](#id 资源)
-* [Syntax](#syntax)
-* [Naming](#naming)
+* [资源命名](#id-资源)
+* [id 资源](#id-资源)
+* [菜单](#syntax)
+* [字符串](#naming)
 * [Comments](#comments)
     * [Comment Annotations](#comment-annotations)
-* [Classes](#classes)
-* [Exceptions](#exceptions)
+* [Preference 特有](#classes)
+* [Activity和Fragment](#exceptions)
 * [Collections](#collections)
 * [Strings](#strings)
 * [Regular Expressions](#regular-expressions)
@@ -26,35 +27,38 @@
 
 2个词之间以_分割
 
-###控件的id
+* 控件的id
 
 因为Android这里是强转的，编译器无法发现类型错误，所以用类似匈牙利系统命名法
-
+```
 TextView -> R.id.tv_xxx
 
 Button -> R.id.btn_xxx
-
-###菜单的id
+```
+* 菜单的id
 
 全部以menu_开头，比如
-
+```
 R.id.menu_save
 
 R.id.menu_close
+```
 
 #布局
 
 #菜单
 
 /res/menu 文件夹下面，分别是这样：
-
+```
 R.menu.actionbar_menu_xxx
 
 R.menu.contextual_menu_xxx
 
 R.menu.popup_menu_xxx
-
-floating menu全部会以 DialogFragment 的形式实现，所以不需要
+```
+> floating menu全部会以 DialogFragment 的形式实现，所以不需要
+ <br/>
+>
 
 
 #字符串
@@ -70,6 +74,7 @@ style 资源，首字母小写，后面词首字母大写
 string，title 是 pref_xxx_title 这样的形式，summary 是 pref_xxx_summary 
 
 ##Activity和Fragment的命名，如果是 Dialog，可以省略 Fragment 或者 Activity
+
 
 动词+名词+Activity或者Fragment，比如 UpdateRemarkDialog
 
