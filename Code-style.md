@@ -1,3 +1,27 @@
+# 序
+
+四次元的 Code Style，完善中
+
+# Code Style #
+
+尽可能遵守，看情况违背
+
+## 目录表
+
+* [id 资源](#id 资源)
+* [Syntax](#syntax)
+* [Naming](#naming)
+* [Comments](#comments)
+    * [Comment Annotations](#comment-annotations)
+* [Classes](#classes)
+* [Exceptions](#exceptions)
+* [Collections](#collections)
+* [Strings](#strings)
+* [Regular Expressions](#regular-expressions)
+* [Percent Literals](#percent-literals)
+* [Metaprogramming](#metaprogramming)
+* [Misc](#misc)
+
 ##id 资源
 
 2个词之间以_分割
