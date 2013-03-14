@@ -67,8 +67,8 @@ R.menu.popup_menu_xxx
 ##图片资源
 /res/drawable 里面存放 xml 格式的图片
 
-亮色系图片 R.drawable.xxx_light
-暗色系图片 R.drawable.xxx_dark
+亮色系图片 `R.drawable.xxx_light`
+暗色系图片 `R.drawable.xxx_dark`
 
 
 ##字符串
@@ -86,13 +86,17 @@ style 资源，首字母小写，后面词首字母大写
 
 string，title 是 pref_xxx_title 这样的形式，summary 是 pref_xxx_summary 
 
-##Activity和Fragment的命名，如果是 Dialog，可以省略 Fragment 或者 Activity
+##Activity和Fragment的命名
 
-
-动词+名词+Activity或者Fragment，比如 UpdateRemarkDialog
+动词+名词+Activity或者Fragment
 
 名词+Activity
 
+如果是 Dialog，可以省略 Fragment 或者 Activity
+```
+ UpdateRemarkDialog
+ SearchUserFragment
+```
 ##class View 变量
 Activity或者Fragment需要牵扯到的控件变量超过5个时候，建个Layout的private
 class，在里面设置好需要的变量，然后链接上去，以后从 layout.xxx 来获得
