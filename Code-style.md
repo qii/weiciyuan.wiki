@@ -8,7 +8,7 @@
 
 ## 目录表
 
-* [资源命名](#id-资源)
+* [layout](#id-资源)
 * [id 资源](#id-资源)
 * [菜单](#syntax)
 * [字符串](#naming)
@@ -22,6 +22,19 @@
 * [Percent Literals](#percent-literals)
 * [Metaprogramming](#metaprogramming)
 * [Misc](#misc)
+
+##layout
+以Activity或Fragment class名开头
+```
+AccountActivity 的布局-> R.layout.accountactivity_layout
+
+AccountActivity 滑动菜单的布局 -> R.layout.accountactivity_menu_left_layout
+
+```
+对于公用的布局，看情况，比如
+```
+R.layout.viewpager_layout
+```
 
 ##id 资源
 
@@ -44,8 +57,6 @@ R.id.menu_save
 R.id.menu_close
 ```
 
-#布局
-
 #菜单
 
 /res/menu 文件夹下面，分别是这样：
@@ -60,12 +71,17 @@ R.menu.popup_menu_xxx
  <br/>
 >
 
-
-#字符串
+##图片资源
+/res/drawable 里面存放 xml 格式的图片
+ 
+##字符串
 
 string 资源，2个词之间以_分割
-
-#样式
+```
+  <string name="add_topic">添加话题</string>
+  <string name="add_topic_hint">不需要#号</string>
+```
+##样式
 
 style 资源，首字母小写，后面词首字母大写
 
