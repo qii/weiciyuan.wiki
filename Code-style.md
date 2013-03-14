@@ -12,16 +12,9 @@
 * [id 资源](#id-资源)
 * [菜单](#syntax)
 * [字符串](#naming)
-* [Comments](#comments)
-    * [Comment Annotations](#comment-annotations)
 * [Preference 特有](#classes)
 * [Activity和Fragment](#exceptions)
-* [Collections](#collections)
-* [Strings](#strings)
-* [Regular Expressions](#regular-expressions)
-* [Percent Literals](#percent-literals)
-* [Metaprogramming](#metaprogramming)
-* [Misc](#misc)
+
 
 ##layout
 以Activity或Fragment class名开头
