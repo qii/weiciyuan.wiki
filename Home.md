@@ -17,4 +17,5 @@ slidingmenu 废弃 <br>
 [[模拟延时丢包]]
 
 ##code style
+[[Android Code Style Guidelines]]
 [[code style]]
